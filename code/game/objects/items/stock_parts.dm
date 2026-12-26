@@ -13,7 +13,7 @@
 		/obj/item/reagent_containers/glass/beaker/large,
 		/obj/item/reagent_containers/glass/beaker/bluespace
 		)
-	storage_slots = 50
+	storage_slots = 60
 	use_to_pickup = TRUE
 	allow_quick_gather = TRUE
 	allow_quick_empty = TRUE
