@@ -19,7 +19,7 @@
 	allow_quick_empty = TRUE
 	display_contents_with_number = TRUE
 	max_w_class = WEIGHT_CLASS_NORMAL
-	max_combined_w_class = 100
+	max_combined_w_class = 120
 	usesound = 'sound/items/rped.ogg'
 	origin_tech = "engineering=1"
 	materials = list(MAT_METAL = 10000, MAT_GLASS = 5000)
